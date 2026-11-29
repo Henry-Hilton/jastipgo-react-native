@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-export const baseUrl = (process.env.EXPO_PUBLIC_API_BASE_URL || 'https://ubaya.fun/flutter/160423172').replace(/\/+$/, '');
+export const baseUrl = (process.env.EXPO_PUBLIC_API_BASE_URL || 'https://ubaya.fun/react/160423172').replace(/\/+$/, '');
 export type Role = 'penitip' | 'jastiper';
 export type User = { id: number; name: string; email: string };
 export type Session = { token: string; user: User; role: Role };

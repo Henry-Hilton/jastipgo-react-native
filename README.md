@@ -11,7 +11,7 @@ npm start
 
 Scan the QR code with a compatible Expo Go on Android or iOS. For the browser, run `npm run web`. Use a phone to test taking the check-in selfie and collecting GPS coordinates.
 
-The app defaults to `https://ubaya.fun/flutter/160423172`, the existing course-hosted PHP API. The shorter path `https://ubaya.fun/160423172` currently returns 404. If the instructor provides a different API path, copy `.env.example` to `.env.local`, update `EXPO_PUBLIC_API_BASE_URL`, and restart Expo. API URLs are public build settings. Accounts, balances, and orders belong to the configured server.
+The app defaults to `https://ubaya.fun/react/160423172`, the course-hosted PHP API for the React Native project. If the instructor provides a different API path, copy `.env.example` to `.env.local`, update `EXPO_PUBLIC_API_BASE_URL`, and restart Expo. API URLs are public build settings. Accounts, balances, and orders belong to the configured server.
 
 ## Demo flow
 

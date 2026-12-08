@@ -1,4 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as SecureStore from 'expo-secure-store';
+import { Platform } from 'react-native';
 
 export const baseUrl = (process.env.EXPO_PUBLIC_API_BASE_URL || 'https://ubaya.fun/react/160423172').replace(/\/+$/, '');
 export type Role = 'penitip' | 'jastiper';
@@ -22,31 +24,72 @@ export type Trip = {
   summary?: { product_id: number; name: string; quantity: number; total: number }[];
 };
 export type CartItem = Product & { quantity: number };
+export type OrderItem = { product_id: number; name: string; quantity: number; price: number };
 export type Order = {
   id: number; trip_name: string; buyer_name: string; seller_name: string; total: number; status: string;
-  rating: number | null; items: { id: number; name: string; quantity: number; price: number }[];
+  rating: number | null; items?: OrderItem[] | null;
 };
 export type Wallet = { balance: number; ledger: { id: number; amount: number; description: string; created_at: string }[] };
 export type Notice = { id: number; message: string; is_read: number; created_at: string };
 
-const storageKey = 'jastipgo.session:' + baseUrl;
+// SecureStore keys hanya boleh berisi huruf, angka, titik, tanda hubung, dan underscore.
+// Gunakan key tetap yang aman; jangan gabungkan URL API karena URL mengandung ':' dan '/'.
+const secureStorageKey = 'jastipgo_session_v1';
+const legacyStorageKey = 'jastipgo.session:' + baseUrl;
+
+// Android menggunakan SharedPreferences terenkripsi melalui Expo SecureStore.
+// iOS menggunakan Keychain. Web tetap menggunakan AsyncStorage.
+async function readStoredSession() {
+  if (Platform.OS === 'web') return AsyncStorage.getItem(legacyStorageKey);
+
+  const secureValue = await SecureStore.getItemAsync(secureStorageKey);
+  if (secureValue) return secureValue;
+
+  // Migrasi satu kali dari sesi lama di AsyncStorage.
+  // Legacy key boleh mengandung URL karena hanya dipakai oleh AsyncStorage, bukan SecureStore.
+  const legacyValue = await AsyncStorage.getItem(legacyStorageKey);
+  if (legacyValue) {
+    await SecureStore.setItemAsync(secureStorageKey, legacyValue);
+    await AsyncStorage.removeItem(legacyStorageKey);
+  }
+  return legacyValue;
+}
+
 export async function restoreSession(): Promise<Session | null> {
-  const saved = await AsyncStorage.getItem(storageKey);
+  const saved = await readStoredSession();
   if (!saved) return null;
+
   try {
     const value = JSON.parse(saved);
-    if (typeof value.token === 'string' && value.user?.id && ['penitip', 'jastiper'].includes(value.role)) {
-      return value;
+    if (
+      typeof value.token === 'string' &&
+      value.user?.id &&
+      ['penitip', 'jastiper'].includes(value.role)
+    ) {
+      return value as Session;
     }
   } catch {
-    // Invalid local data falls through to cleanup.
+    // Data sesi yang tidak valid akan dibersihkan.
   }
+
   await saveSession(null);
   return null;
 }
 
-export function saveSession(session: Session | null) {
-  return session ? AsyncStorage.setItem(storageKey, JSON.stringify(session)) : AsyncStorage.removeItem(storageKey);
+export async function saveSession(session: Session | null) {
+  if (Platform.OS === 'web') {
+    if (session) await AsyncStorage.setItem(legacyStorageKey, JSON.stringify(session));
+    else await AsyncStorage.removeItem(legacyStorageKey);
+    return;
+  }
+
+  if (session) {
+    await SecureStore.setItemAsync(secureStorageKey, JSON.stringify(session));
+    await AsyncStorage.removeItem(legacyStorageKey);
+  } else {
+    await SecureStore.deleteItemAsync(secureStorageKey);
+    await AsyncStorage.removeItem(legacyStorageKey);
+  }
 }
 
 export class ApiError extends Error {

@@ -23,9 +23,9 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const update = useCallback(async (next: Session | null) => {
+    await saveSession(next);
     current.current = next;
     setSession(next);
-    await saveSession(next);
   }, []);
 
   const call = useCallback(async <T,>(action: string, data?: object) => {

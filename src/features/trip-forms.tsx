@@ -1,4 +1,5 @@
 import * as ImagePicker from 'expo-image-picker';
+import * as ImageManipulator from 'expo-image-manipulator';
 import * as Location from 'expo-location';
 import { useState } from 'react';
 import { Modal, Platform, Pressable, Text, View } from 'react-native';
@@ -19,15 +20,39 @@ async function choosePhoto(camera: boolean, front = false) {
   if (camera && Platform.OS !== 'web' && !(await ImagePicker.requestCameraPermissionsAsync()).granted) {
     throw new Error('Izin kamera diperlukan.');
   }
+
   const options: ImagePicker.ImagePickerOptions = {
-    mediaTypes: ['images'], base64: true, quality: 0.55, allowsEditing: true,
+    mediaTypes: ['images'],
+    base64: false,
+    quality: 1,
+    allowsEditing: true,
     cameraType: front ? ImagePicker.CameraType.front : ImagePicker.CameraType.back,
   };
   const result = await (camera ? ImagePicker.launchCameraAsync(options) : ImagePicker.launchImageLibraryAsync(options));
   if (result.canceled) return null;
-  const image = result.assets[0]?.base64;
-  if (!image) throw new Error('Foto tidak dapat dibaca.');
-  return image;
+
+  const asset = result.assets[0];
+  if (!asset?.uri || !asset.width || !asset.height) throw new Error('Foto tidak dapat dibaca.');
+
+  // Batasi sisi terpanjang menjadi 1600 px agar selalu di bawah batas backend
+  // 4096 px dan 16 megapiksel. Foto juga dikonversi menjadi JPEG agar formatnya
+  // konsisten, termasuk foto dari perangkat yang menghasilkan HEIC.
+  const ratio = Math.min(1, 1600 / Math.max(asset.width, asset.height));
+  const width = Math.max(1, Math.round(asset.width * ratio));
+  const height = Math.max(1, Math.round(asset.height * ratio));
+
+  const resized = await ImageManipulator.manipulateAsync(
+    asset.uri,
+    [{ resize: { width, height } }],
+    {
+      compress: 0.75,
+      format: ImageManipulator.SaveFormat.JPEG,
+      base64: true,
+    }
+  );
+
+  if (!resized.base64) throw new Error('Foto gagal diproses. Silakan ambil foto ulang.');
+  return resized.base64;
 }
 
 export function TripForm({ trip, done, cancel }: { trip?: Trip; done: (id: number) => Promise<void>; cancel: () => void }) {

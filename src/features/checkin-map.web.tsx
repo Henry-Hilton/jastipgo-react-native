@@ -1,3 +1,5 @@
+// Embed an OpenStreetMap view on web. The bounding box sets the initial viewport and the selected point controls the marker.
+
 import type { Checkin } from './api';
 
 export default function CheckinMap({ selected }: { checkins: Checkin[]; selected: Checkin }) {

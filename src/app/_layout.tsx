@@ -1,3 +1,5 @@
+// Wait for session restoration before showing protected routes. Changing a guard controls which screens appear, but PHP still authorizes requests.
+
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { SessionProvider, useSession } from '@/features/session';

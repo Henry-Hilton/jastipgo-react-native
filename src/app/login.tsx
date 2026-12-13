@@ -1,3 +1,5 @@
+// Keep login and registration in one form. Changing the mode toggles the name field, validation, and authentication action.
+
 import { useState } from 'react';
 import { Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';

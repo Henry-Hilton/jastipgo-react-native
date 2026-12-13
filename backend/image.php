@@ -1,5 +1,7 @@
 <?php
 
+// Serve validated relative PNG paths. Keep the path pattern strict to prevent reads outside the upload layout.
+
 declare(strict_types=1);
 
 // Serve normalized uploads with CORS on both nginx and Apache hosting.

@@ -1,3 +1,5 @@
+# Set Apache rules for the backend directory. Removing the file rules may expose private config or SQL on Apache.
+
 Options -Indexes
 <IfModule mod_setenvif.c>
     SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1

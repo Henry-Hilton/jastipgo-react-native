@@ -1,3 +1,5 @@
+// Share category controls and product cards between screens. The parent owns filter state and the router owns navigation.
+
 import { router } from 'expo-router';
 import { Image, Pressable, Text, View } from 'react-native';
 import { money, photoUrl, type Category, type Product } from './api';

@@ -1,3 +1,5 @@
+// Show account, wallet and inbox. Keep the pending top-up key until the outcome is known so retrying a lost response does not credit the wallet twice.
+
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { randomUUID } from 'expo-crypto';
 import { useCallback, useState } from 'react';

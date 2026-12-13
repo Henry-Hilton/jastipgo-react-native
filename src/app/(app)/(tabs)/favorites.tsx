@@ -1,3 +1,5 @@
+// Use the catalog with favorites enabled. Removing the flag returns the regular catalog instead of the signed-in user’s saved items.
+
 import { useCallback } from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Text } from 'react-native';

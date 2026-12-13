@@ -1,3 +1,5 @@
+// Display role-specific order actions. Changing a transition here also requires the PHP order rules to accept it.
+
 import { useCallback, useState } from 'react';
 import { Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';

@@ -1,3 +1,5 @@
+// Keep restored account and role in React context. Save changes before publishing them so a failed storage write is visible to callers.
+
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { ApiError, request, restoreSession, saveSession, type Role, type Session } from './api';
 

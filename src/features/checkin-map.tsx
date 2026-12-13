@@ -1,3 +1,5 @@
+// Show the selected point and history on the native map. The latitude and longitude deltas control the initial zoom.
+
 import MapView, { Marker } from 'react-native-maps';
 import type { Checkin } from './api';
 

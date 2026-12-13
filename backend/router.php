@@ -1,5 +1,7 @@
 <?php
 
+// Route requests for the local PHP server. Path checks keep config, SQL and internal PHP files out of direct browser access.
+
 // Local PHP development server only. Apache uses the supplied .htaccess files.
 if (PHP_SAPI !== 'cli-server') {
     http_response_code(404);

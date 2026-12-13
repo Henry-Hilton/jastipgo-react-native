@@ -1,3 +1,5 @@
+// Translate app actions to PHP requests and persist login. Changing action names, payload keys or response types requires matching the PHP contract.
+
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as SecureStore from 'expo-secure-store';
 import { Platform } from 'react-native';

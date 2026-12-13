@@ -1,4 +1,7 @@
+// Set up the bottom tabs and safe-area space. Cart visibility follows the role, while PHP checks the role on writes.
+
 import { Tabs } from 'expo-router';
+import type { ColorValue } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '@/features/session';
@@ -7,9 +10,11 @@ import { colors } from '@/features/ui';
 type IconName = keyof typeof Ionicons.glyphMap;
 
 function tabIcon(outline: IconName, filled: IconName) {
-  return ({ color, focused }: { color: string; focused: boolean }) => (
-    <Ionicons name={focused ? filled : outline} size={21} color={color} />
-  );
+  return function TabIcon({ color, focused }: { color: ColorValue; focused: boolean }) {
+    // Ionicons accepts text and platform colors, while the navigator can also supply a number.
+    const tint = typeof color === 'number' ? colors.muted : color ?? colors.muted;
+    return <Ionicons name={focused ? filled : outline} size={21} color={tint} />;
+  };
 }
 
 export default function TabLayout() {

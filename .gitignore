@@ -1,3 +1,5 @@
+# Keep credentials, local dependencies, native build folders and uploads out of Git. Changing this file does not untrack files already committed.
+
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
 # dependencies

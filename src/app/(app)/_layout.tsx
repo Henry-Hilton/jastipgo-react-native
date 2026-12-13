@@ -1,3 +1,5 @@
+// Declare the authenticated stack. Route names must match the folders so product and trip links resolve.
+
 import { Stack } from 'expo-router';
 import { colors } from '@/features/ui';
 

@@ -1,3 +1,5 @@
+-- Install JasTipGo tables and seed categories. Editing a CREATE TABLE statement changes fresh installs, while existing databases need a migration.
+
 -- Import into the existing student database. All money values use whole rupiah.
 SET NAMES utf8mb4;
 CREATE TABLE IF NOT EXISTS users (

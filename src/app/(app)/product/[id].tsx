@@ -1,3 +1,5 @@
+// Load a product by its route ID. The role and owner checks control shopping buttons, and the backend validates the write.
+
 import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Text, View } from 'react-native';

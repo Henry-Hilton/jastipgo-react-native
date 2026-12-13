@@ -1,3 +1,5 @@
+// Select active trips for buyers and owned trips for sellers. Changing mine changes which list the backend returns.
+
 import { router } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Text, View } from 'react-native';

@@ -24,7 +24,7 @@ The app defaults to `https://ubaya.fun/react/160423172`, the course-hosted PHP A
 7. On the trip dates, start the live trip and check in with a selfie and current GPS location on a phone. The buyer's trip screen fetches new check-ins every 15 seconds while open.
 8. Check the activity inbox in Akun. The three extra features are favorites, verified reviews, and the inbox.
 
-Session restoration uses AsyncStorage, the React Native persistence approach covered in Week 5. Authentication uses expiring bearer sessions. The backend enforces ownership and roles, checks stock, and records checkout and settlement in database transactions.
+Session restoration uses SecureStore on Android and iOS, with migration from the previous AsyncStorage session. The web app keeps using AsyncStorage. Authentication uses expiring bearer sessions. The backend enforces ownership and roles, checks stock, and records checkout and settlement in database transactions.
 
 ## PHP/MySQL
 
@@ -37,6 +37,10 @@ php -S 127.0.0.1:8091 -t backend backend/router.php
 ```
 
 Set `EXPO_PUBLIC_API_BASE_URL=http://127.0.0.1:8091` for a browser on the same computer. A phone needs an API URL reachable from the phone.
+
+## Code walkthrough
+
+The [code guide](docs/code-guide.md) links line-by-line explanations for the app, PHP backend, database schema, and configuration. It also describes the files npm and Expo generate or package.
 
 ## Checks
 

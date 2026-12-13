@@ -1,5 +1,7 @@
 <?php
 
+// Dispatch JSON actions. Keep authorization and transactions on the server so direct API calls follow the same rules as the app.
+
 declare(strict_types=1);
 require_once __DIR__ . '/core.php';
 

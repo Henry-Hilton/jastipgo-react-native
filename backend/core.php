@@ -1,5 +1,7 @@
 <?php
 
+// Centralize database access, authorization, validation and image storage. Edits here affect every PHP action that calls these helpers.
+
 declare(strict_types=1);
 
 final class ApiError extends RuntimeException

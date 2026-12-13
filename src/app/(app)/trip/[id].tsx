@@ -1,3 +1,5 @@
+// Load seller tools and check-in history with trip details. Polling frequency affects freshness and server load.
+
 import { useLocalSearchParams } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Text, View } from 'react-native';

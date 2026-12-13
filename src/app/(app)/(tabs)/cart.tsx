@@ -1,3 +1,5 @@
+// Read totals from cart rows and submit checkout by operation key. PHP recalculates totals and checks stock inside the transaction.
+
 import { randomUUID } from 'expo-crypto';
 import { useCallback, useRef, useState } from 'react';
 import { Text, View } from 'react-native';

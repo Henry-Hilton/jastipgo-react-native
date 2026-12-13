@@ -1,3 +1,5 @@
+// Submit trip, product, request and check-in data. Changing client limits changes feedback or upload size, while PHP still validates submissions.
+
 import * as ImagePicker from 'expo-image-picker';
 import * as ImageManipulator from 'expo-image-manipulator';
 import * as Location from 'expo-location';

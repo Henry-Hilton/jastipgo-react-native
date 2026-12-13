@@ -1,3 +1,5 @@
+// Own shared screen styling and request state. Style edits affect all callers, and changing focus or retry handling affects data freshness.
+
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { useFocusEffect } from 'expo-router';
 import {

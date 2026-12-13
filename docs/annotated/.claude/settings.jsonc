@@ -1,0 +1,11 @@
+// Annotated reference for .claude/settings.json. Edit the actual JSON file to change behavior.
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+{
+  // Sets the enabledPlugins option. Keep its value type and spelling compatible with the tool that reads this manifest.
+  "enabledPlugins": {
+    // Sets the expo@claude-plugins-official option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "expo@claude-plugins-official": true
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  }
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+}

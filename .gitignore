@@ -1,50 +1,88 @@
+# Source comment. Editing it updates the explanation only.
 # Keep credentials, local dependencies, native build folders and uploads out of Git. Changing this file does not untrack files already committed.
 
+# Source comment. Editing it updates the explanation only.
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
+# Source comment. Editing it updates the explanation only.
 # dependencies
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 node_modules/
 
+# Source comment. Editing it updates the explanation only.
 # Expo
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 .expo/
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 dist/
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 web-build/
+# Matches an ignore rule. Editing it changes which untracked paths Git notices.
 expo-env.d.ts
 
+# Source comment. Editing it updates the explanation only.
 # Native
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 .kotlin/
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.orig.*
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.jks
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.p8
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.p12
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.key
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.mobileprovision
 
+# Source comment. Editing it updates the explanation only.
 # Metro
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 .metro-health-check*
 
+# Source comment. Editing it updates the explanation only.
 # debug
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 npm-debug.*
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 yarn-debug.*
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 yarn-error.*
 
+# Source comment. Editing it updates the explanation only.
 # macOS
+# Matches an ignore rule. Editing it changes which untracked paths Git notices.
 .DS_Store
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.pem
 
+# Source comment. Editing it updates the explanation only.
 # local env files
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 .env*.local
 
+# Source comment. Editing it updates the explanation only.
 # typescript
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 *.tsbuildinfo
 
+# Matches an ignore rule. Editing it changes which untracked paths Git notices.
 example
 
+# Source comment. Editing it updates the explanation only.
 # generated native folders
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 /ios
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 /android
 
+# Source comment. Editing it updates the explanation only.
 # Backend secrets and user uploads
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 /backend/config.php
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 /backend/images/*
+# Matches paths Git should ignore, or re-includes them when prefixed with an exclamation mark. Changing the pattern changes which untracked files Git notices.
 !/backend/images/.htaccess

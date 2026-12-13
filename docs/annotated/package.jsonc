@@ -1,0 +1,105 @@
+// Annotated reference for package.json. Edit the actual JSON file to change behavior.
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+{
+  // Sets project, icon or package name. Changes take effect the next time the corresponding tool loads or builds the project.
+  "name": "jastipgo",
+  // Sets public application version. Changes take effect the next time the corresponding tool loads or builds the project.
+  "version": "1.0.0",
+  // Sets JavaScript entry module. Changes take effect the next time the corresponding tool loads or builds the project.
+  "main": "expo-router/entry",
+  // Sets packages installed for the running app. Changes take effect the next time the corresponding tool loads or builds the project.
+  "dependencies": {
+    // Selects the supported version or range for @expo/ui. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "@expo/ui": "~58.0.29",
+    // Selects the version of the package providing tab icon glyphs. Run the SDK-compatible install command and update the lockfile when changing it.
+    "@expo/vector-icons": "^15.0.2",
+    // Selects the version of the package providing web sessions, legacy native sessions and pending top-up operations. Run the SDK-compatible install command and update the lockfile when changing it.
+    "@react-native-async-storage/async-storage": "2.2.0",
+    // Sets root of the Expo project settings. Changes take effect the next time the corresponding tool loads or builds the project.
+    "expo": "~58.0.26",
+    // Selects the supported version or range for expo-constants. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-constants": "~58.0.16",
+    // Selects the version of the package providing random operation keys. Run the SDK-compatible install command and update the lockfile when changing it.
+    "expo-crypto": "~58.0.8",
+    // Selects the supported version or range for expo-device. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-device": "~58.0.5",
+    // Selects the supported version or range for expo-font. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-font": "~58.0.12",
+    // Selects the supported version or range for expo-glass-effect. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-glass-effect": "~58.0.5",
+    // Selects the supported version or range for expo-image. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-image": "~58.0.18",
+    // Selects the version of the package providing client-side image resizing and JPEG encoding. Run the SDK-compatible install command and update the lockfile when changing it.
+    "expo-image-manipulator": "~58.0.16",
+    // Selects the version of the package providing camera and gallery selection. Run the SDK-compatible install command and update the lockfile when changing it.
+    "expo-image-picker": "~58.0.10",
+    // Selects the supported version or range for expo-linking. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-linking": "~58.0.17",
+    // Selects the version of the package providing foreground GPS permission and coordinates. Run the SDK-compatible install command and update the lockfile when changing it.
+    "expo-location": "~58.0.22",
+    // Selects the version of the package providing route discovery and navigation. Run the SDK-compatible install command and update the lockfile when changing it.
+    "expo-router": "~58.0.32",
+    // Selects the version of the package providing native encrypted session storage. Run the SDK-compatible install command and update the lockfile when changing it.
+    "expo-secure-store": "~58.0.3",
+    // Selects the supported version or range for expo-splash-screen. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-splash-screen": "~58.0.14",
+    // Selects the supported version or range for expo-status-bar. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-status-bar": "~58.0.5",
+    // Selects the supported version or range for expo-symbols. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-symbols": "~58.0.5",
+    // Selects the supported version or range for expo-system-ui. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-system-ui": "~58.0.7",
+    // Selects the supported version or range for expo-web-browser. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "expo-web-browser": "~58.1.0",
+    // Selects the version of the package providing component rendering and hooks. Run the SDK-compatible install command and update the lockfile when changing it.
+    "react": "19.3.0",
+    // Selects the version of the package providing browser rendering. Run the SDK-compatible install command and update the lockfile when changing it.
+    "react-dom": "19.3.0",
+    // Selects the version of the package providing native UI primitives and platform APIs. Run the SDK-compatible install command and update the lockfile when changing it.
+    "react-native": "0.88.1",
+    // Selects the supported version or range for react-native-gesture-handler. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "react-native-gesture-handler": "~3.3.0",
+    // Selects the version of the package providing native check-in map and markers. Run the SDK-compatible install command and update the lockfile when changing it.
+    "react-native-maps": "1.29.11",
+    // Selects the supported version or range for react-native-reanimated. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "react-native-reanimated": "4.7.1",
+    // Selects the version of the package providing safe-area insets for headers and tabs. Run the SDK-compatible install command and update the lockfile when changing it.
+    "react-native-safe-area-context": "~5.11.1",
+    // Selects the supported version or range for react-native-screens. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "react-native-screens": "~4.30.1",
+    // Selects the version of the package providing browser mappings for React Native UI. Run the SDK-compatible install command and update the lockfile when changing it.
+    "react-native-web": "~0.21.4",
+    // Selects the supported version or range for react-native-worklets. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "react-native-worklets": "0.13.0"
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  },
+  // Sets packages used by build and validation tools. Changes take effect the next time the corresponding tool loads or builds the project.
+  "devDependencies": {
+    // Selects the supported version or range for @types/react. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "@types/react": "~19.3.0",
+    // Selects the supported version or range for eslint. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "eslint": "^9.39.5",
+    // Selects the supported version or range for eslint-config-expo. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "eslint-config-expo": "~58.0.4",
+    // Selects the supported version or range for typescript. Changing it requires updating the lockfile and rechecking SDK compatibility.
+    "typescript": "~6.0.3"
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  },
+  // Sets commands registered for npm run. Changes take effect the next time the corresponding tool loads or builds the project.
+  "scripts": {
+    // Sets the start option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "start": "expo start",
+    // Sets Android-specific settings. Changes take effect the next time the corresponding tool loads or builds the project.
+    "android": "expo start --android",
+    // Sets iOS-specific settings. Changes take effect the next time the corresponding tool loads or builds the project.
+    "ios": "expo start --ios",
+    // Sets web export settings. Changes take effect the next time the corresponding tool loads or builds the project.
+    "web": "expo start --web",
+    // Sets the lint option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "lint": "expo lint"
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  },
+  // Sets npm publishing guard. Changes take effect the next time the corresponding tool loads or builds the project.
+  "private": true
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+}

@@ -1,10 +1,19 @@
+# Source comment. Editing it updates the explanation only.
 # Set Apache rules for the upload directory. Keep executable file types blocked and directory listing disabled.
 
+# Sets or groups an Apache server rule. Changing it can change access, content handling or response headers when Apache reads this file.
 Options -Indexes -ExecCGI
+# Creates the named JSX element. Replacing it changes its behavior or layout and may require different properties.
 <FilesMatch "\.(php|phtml|phar|cgi|pl|html|svg)$">
+    # Sets or groups an Apache server rule. Changing it can change access, content handling or response headers when Apache reads this file.
     Require all denied
+# Closes this JSX element. Moving its closing tag changes which children are inside it and therefore changes the component hierarchy.
 </FilesMatch>
+# Creates the named JSX element. Replacing it changes its behavior or layout and may require different properties.
 <IfModule mod_headers.c>
+    # Sets or groups an Apache server rule. Changing it can change access, content handling or response headers when Apache reads this file.
     Header set X-Content-Type-Options nosniff
+    # Controls cross-origin browser requests. Removing the required origin, method or headers can break the Expo web app while native requests still work.
     Header set Access-Control-Allow-Origin "*"
+# Closes this JSX element. Moving its closing tag changes which children are inside it and therefore changes the component hierarchy.
 </IfModule>

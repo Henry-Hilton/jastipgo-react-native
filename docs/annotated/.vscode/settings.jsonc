@@ -1,0 +1,15 @@
+// Annotated reference for .vscode/settings.json. Edit the actual JSON file to change behavior.
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+{
+  // Sets the editor.codeActionsOnSave option. Keep its value type and spelling compatible with the tool that reads this manifest.
+  "editor.codeActionsOnSave": {
+    // Sets the source.fixAll option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "source.fixAll": "explicit",
+    // Sets the source.organizeImports option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "source.organizeImports": "explicit",
+    // Sets the source.sortMembers option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "source.sortMembers": "explicit"
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  }
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+}

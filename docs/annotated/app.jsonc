@@ -1,0 +1,115 @@
+// Annotated reference for app.json. Edit the actual JSON file to change behavior.
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+{
+  // Sets root of the Expo project settings. Changes take effect the next time the corresponding tool loads or builds the project.
+  "expo": {
+    // Sets project, icon or package name. Changes take effect the next time the corresponding tool loads or builds the project.
+    "name": "JasTipGo",
+    // Sets URL-friendly Expo project name. Changes take effect the next time the corresponding tool loads or builds the project.
+    "slug": "jastipgo",
+    // Sets public application version. Changes take effect the next time the corresponding tool loads or builds the project.
+    "version": "1.0.0",
+    // Sets allowed device orientation. Changes take effect the next time the corresponding tool loads or builds the project.
+    "orientation": "portrait",
+    // Sets primary icon asset. Changes take effect the next time the corresponding tool loads or builds the project.
+    "icon": "./assets/images/icon.png",
+    // Sets deep-link prefix. Changes take effect the next time the corresponding tool loads or builds the project.
+    "scheme": "jastipgo",
+    // Sets system theme policy. Changes take effect the next time the corresponding tool loads or builds the project.
+    "userInterfaceStyle": "light",
+    // Sets iOS-specific settings. Changes take effect the next time the corresponding tool loads or builds the project.
+    "ios": {
+      // Sets primary icon asset. Changes take effect the next time the corresponding tool loads or builds the project.
+      "icon": "./assets/expo.icon"
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    },
+    // Sets Android-specific settings. Changes take effect the next time the corresponding tool loads or builds the project.
+    "android": {
+      // Sets Android launcher icon layers. Changes take effect the next time the corresponding tool loads or builds the project.
+      "adaptiveIcon": {
+        // Sets background fill. Changes take effect the next time the corresponding tool loads or builds the project.
+        "backgroundColor": "#E6F4FE",
+        // Sets Android icon foreground image. Changes take effect the next time the corresponding tool loads or builds the project.
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        // Sets Android icon background image. Changes take effect the next time the corresponding tool loads or builds the project.
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        // Sets Android themed icon layer. Changes take effect the next time the corresponding tool loads or builds the project.
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      },
+      // Sets Android predictive-back behavior. Changes take effect the next time the corresponding tool loads or builds the project.
+      "predictiveBackGestureEnabled": false
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    },
+    // Sets web export settings. Changes take effect the next time the corresponding tool loads or builds the project.
+    "web": {
+      // Sets app export mode. Changes take effect the next time the corresponding tool loads or builds the project.
+      "output": "server",
+      // Sets browser tab icon. Changes take effect the next time the corresponding tool loads or builds the project.
+      "favicon": "./assets/images/favicon.png"
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    },
+    // Sets Expo plugins that generate platform configuration. Changes take effect the next time the corresponding tool loads or builds the project.
+    "plugins": [
+      // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+      "expo-router",
+      // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+      "expo-secure-store",
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      [
+        // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+        "expo-splash-screen",
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        {
+          // Sets background fill. Changes take effect the next time the corresponding tool loads or builds the project.
+          "backgroundColor": "#208AEF",
+          // Sets image asset referenced by the build tool. Changes take effect the next time the corresponding tool loads or builds the project.
+          "image": "./assets/images/splash-icon.png",
+          // Sets display width of the splash image. Changes take effect the next time the corresponding tool loads or builds the project.
+          "imageWidth": 76
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        }
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      ],
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      [
+        // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+        "expo-image-picker",
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        {
+          // Sets whether the image picker requests a microphone permission. Changes take effect the next time the corresponding tool loads or builds the project.
+          "microphonePermission": false,
+          // Sets iOS photo access prompt text. Changes take effect the next time the corresponding tool loads or builds the project.
+          "photosPermission": "Izinkan JasTipGo memilih foto barang.",
+          // Sets camera access prompt text. Changes take effect the next time the corresponding tool loads or builds the project.
+          "cameraPermission": "Izinkan JasTipGo mengambil foto barang dan selfie check-in."
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        }
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      ],
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      [
+        // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+        "expo-location",
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        {
+          // Sets foreground location prompt text. Changes take effect the next time the corresponding tool loads or builds the project.
+          "locationWhenInUsePermission": "Izinkan JasTipGo mengambil lokasi saat check-in trip."
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        }
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      ]
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    ],
+    // Sets optional Expo compiler and routing features. Changes take effect the next time the corresponding tool loads or builds the project.
+    "experiments": {
+      // Sets generation of typed Expo Router destinations. Changes take effect the next time the corresponding tool loads or builds the project.
+      "typedRoutes": true,
+      // Sets automatic React compiler optimization. Changes take effect the next time the corresponding tool loads or builds the project.
+      "reactCompiler": true
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    }
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  }
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+}

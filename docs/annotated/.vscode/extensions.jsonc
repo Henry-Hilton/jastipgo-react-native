@@ -1,0 +1,3 @@
+// Annotated reference for .vscode/extensions.json. Edit the actual JSON file to change behavior.
+// Continues the surrounding expression or call with the arguments shown. Changing them affects that operation’s output or branch selection.
+{ "recommendations": ["expo.vscode-expo-tools"] }

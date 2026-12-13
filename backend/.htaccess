@@ -1,9 +1,17 @@
+# Source comment. Editing it updates the explanation only.
 # Set Apache rules for the backend directory. Removing the file rules may expose private config or SQL on Apache.
 
+# Sets or groups an Apache server rule. Changing it can change access, content handling or response headers when Apache reads this file.
 Options -Indexes
+# Creates the named JSX element. Replacing it changes its behavior or layout and may require different properties.
 <IfModule mod_setenvif.c>
+    # Passes or reads the bearer token used to identify the caller. Changing the header or token format must be coordinated across the client, web server and PHP.
     SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+# Closes this JSX element. Moving its closing tag changes which children are inside it and therefore changes the component hierarchy.
 </IfModule>
+# Creates the named JSX element. Replacing it changes its behavior or layout and may require different properties.
 <FilesMatch "^(config.*\.php|schema\.sql)$">
+    # Sets or groups an Apache server rule. Changing it can change access, content handling or response headers when Apache reads this file.
     Require all denied
+# Closes this JSX element. Moving its closing tag changes which children are inside it and therefore changes the component hierarchy.
 </FilesMatch>

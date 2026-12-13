@@ -1,0 +1,81 @@
+// Annotated reference for assets/expo.icon/icon.json. Edit the actual JSON file to change behavior.
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+{
+  // Sets the fill option. Keep its value type and spelling compatible with the tool that reads this manifest.
+  "fill" : {
+    // Sets the automatic-gradient option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "automatic-gradient" : "extended-srgb:0.00000,0.47843,1.00000,1.00000"
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  },
+  // Sets the groups option. Keep its value type and spelling compatible with the tool that reads this manifest.
+  "groups" : [
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    {
+      // Sets the layers option. Keep its value type and spelling compatible with the tool that reads this manifest.
+      "layers" : [
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        {
+          // Sets the image-name option. Keep its value type and spelling compatible with the tool that reads this manifest.
+          "image-name" : "expo-symbol 2.svg",
+          // Sets project, icon or package name. Changes take effect the next time the corresponding tool loads or builds the project.
+          "name" : "expo-symbol 2",
+          // Sets the position option. Keep its value type and spelling compatible with the tool that reads this manifest.
+          "position" : {
+            // Sets the scale option. Keep its value type and spelling compatible with the tool that reads this manifest.
+            "scale" : 1,
+            // Sets the translation-in-points option. Keep its value type and spelling compatible with the tool that reads this manifest.
+            "translation-in-points" : [
+              // Part of the surrounding declaration or statement. Changing its literal or identifier must match the corresponding caller, schema or component definition.
+              1.1008400065293245e-05,
+              // Part of the surrounding declaration or statement. Changing its literal or identifier must match the corresponding caller, schema or component definition.
+              -16.046875
+            // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+            ]
+          // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+          }
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        },
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        {
+          // Sets the image-name option. Keep its value type and spelling compatible with the tool that reads this manifest.
+          "image-name" : "grid.png",
+          // Sets project, icon or package name. Changes take effect the next time the corresponding tool loads or builds the project.
+          "name" : "grid"
+        // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+        }
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      ],
+      // Sets the shadow option. Keep its value type and spelling compatible with the tool that reads this manifest.
+      "shadow" : {
+        // Sets the kind option. Keep its value type and spelling compatible with the tool that reads this manifest.
+        "kind" : "neutral",
+        // Sets the opacity option. Keep its value type and spelling compatible with the tool that reads this manifest.
+        "opacity" : 0.5
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      },
+      // Sets the translucency option. Keep its value type and spelling compatible with the tool that reads this manifest.
+      "translucency" : {
+        // Sets the enabled option. Keep its value type and spelling compatible with the tool that reads this manifest.
+        "enabled" : true,
+        // Sets the value option. Keep its value type and spelling compatible with the tool that reads this manifest.
+        "value" : 0.5
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      }
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    }
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  ],
+  // Sets the supported-platforms option. Keep its value type and spelling compatible with the tool that reads this manifest.
+  "supported-platforms" : {
+    // Sets the circles option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "circles" : [
+      // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+      "watchOS"
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    ],
+    // Sets the squares option. Keep its value type and spelling compatible with the tool that reads this manifest.
+    "squares" : "shared"
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  }
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+}

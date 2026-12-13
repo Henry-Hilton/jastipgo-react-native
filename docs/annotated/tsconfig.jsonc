@@ -1,0 +1,41 @@
+// Annotated reference for tsconfig.json. Edit the actual JSON file to change behavior.
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+{
+  // Sets base config whose defaults are inherited. Changes take effect the next time the corresponding tool loads or builds the project.
+  "extends": "expo/tsconfig.base",
+  // Sets TypeScript checking and resolution settings. Changes take effect the next time the corresponding tool loads or builds the project.
+  "compilerOptions": {
+    // Sets TypeScript strict checks. Changes take effect the next time the corresponding tool loads or builds the project.
+    "strict": true,
+    // Sets TypeScript path aliases. Changes take effect the next time the corresponding tool loads or builds the project.
+    "paths": {
+      // Sets the @/* option. Keep its value type and spelling compatible with the tool that reads this manifest.
+      "@/*": [
+        // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+        "./src/*"
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      ],
+      // Sets the @/assets/* option. Keep its value type and spelling compatible with the tool that reads this manifest.
+      "@/assets/*": [
+        // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+        "./assets/*"
+      // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+      ]
+    // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+    }
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  },
+  // Sets files TypeScript includes in the project. Changes take effect the next time the corresponding tool loads or builds the project.
+  "include": [
+    // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+    "**/*.ts",
+    // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+    "**/*.tsx",
+    // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+    ".expo/types/**/*.ts",
+    // Adds this value to the surrounding configuration array. Replace it only with a value the consuming tool recognizes.
+    "expo-env.d.ts"
+  // Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+  ]
+// Closes or separates part of the surrounding expression, block or data structure. Moving it changes grouping or causes a syntax error.
+}

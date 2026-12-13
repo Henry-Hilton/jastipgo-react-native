@@ -40,7 +40,7 @@ Set `EXPO_PUBLIC_API_BASE_URL=http://127.0.0.1:8091` for a browser on the same c
 
 ## Code walkthrough
 
-The [code guide](docs/code-guide.md) links line-by-line explanations for the app, PHP backend, database schema, and configuration. It also describes the files npm and Expo generate or package.
+Read the line-by-line comments in the source files. The [code guide](docs/code-guide.md) links a separate annotated copy of each JSON file and describes each image asset.
 
 ## Checks
 
